@@ -13,11 +13,12 @@ not_found_handling = "single-page-application"
 run_worker_first = true
 
 [triggers]
-crons = [ "*/5 * * * *" ]
+crons = [ "0 3 * * *" ]
 
 [[d1_databases]]
 binding = "DB"
 database_name = "nodewarden-db"
+database_id = "4707e325-c7e3-45ac-897b-988d304f1c5b"
 
 [[durable_objects.bindings]]
 name = "NOTIFICATIONS_HUB"
@@ -29,6 +30,7 @@ class_name = "BackupTransferRunner"
 
 [[kv_namespaces]]
 binding = "ATTACHMENTS_KV"
+id = "5fbb5c005e2b4b84ae745bd58710aa54"
 
 [[migrations]]
 tag = "v1-notifications-hub"
