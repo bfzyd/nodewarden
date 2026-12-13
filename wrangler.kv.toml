@@ -17,8 +17,8 @@ crons = [ "0 3 * * *" ]
 
 [[d1_databases]]
 binding = "DB"
-database_name = "nodewarden-db"
-database_id = "4707e325-c7e3-45ac-897b-988d304f1c5b"
+database_name = "nodewarden-db-apac"
+database_id = "746edd7f-f399-4e38-b319-4c4323f10805"
 
 [[durable_objects.bindings]]
 name = "NOTIFICATIONS_HUB"
